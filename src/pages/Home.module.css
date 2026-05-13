@@ -1,11 +1,11 @@
 .hero {
   text-align: center;
-  padding: 3rem 1rem;
+  padding: 2.5rem 1rem 2rem;
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  background: linear-gradient(90deg, #38bdf8, #818cf8, #f472b6);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -15,14 +15,59 @@
 .hero p {
   color: var(--muted);
   max-width: 640px;
-  margin: 0 auto 2rem;
+  margin: 0 auto 1.5rem;
+  font-size: 1.05rem;
+}
+
+.cta {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background: var(--primary);
+  color: #0f172a;
+  border-color: var(--primary);
+  font-weight: 600;
+}
+.primaryBtn:hover { background: var(--primary-strong); border-color: var(--primary-strong); }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.statLabel {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  color: var(--primary);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1rem;
-  margin-top: 2rem;
+  margin-top: 1rem;
 }
 
 .card {
@@ -31,15 +76,27 @@
   border-radius: 12px;
   padding: 1.25rem;
   text-align: left;
+  transition: transform 0.15s ease;
 }
+
+.card:hover { transform: translateY(-3px); }
 
 .card h3 {
   color: var(--primary);
   margin-bottom: 0.5rem;
 }
 
-.card p {
+.card div {
   color: var(--muted);
   font-size: 0.9rem;
-  margin: 0;
+  line-height: 1.55;
+}
+
+.card code {
+  background: #0b1220;
+  border: 1px solid var(--border);
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: var(--text);
 }

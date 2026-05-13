@@ -16,5 +16,13 @@
 
 .msg {
   color: var(--muted);
-  margin: 1rem 0 2rem;
+  margin: 1rem 0 0.5rem;
 }
+
+.timer {
+  color: var(--muted);
+  margin: 0 0 2rem;
+  font-size: 0.95rem;
+}
+
+.timer strong { color: var(--primary); font-size: 1.1rem; }
