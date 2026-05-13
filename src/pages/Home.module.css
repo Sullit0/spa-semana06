@@ -39,8 +39,8 @@
   .cta { flex-direction: column; }
   .cta button { width: 100%; min-height: 44px; }
   .stats { grid-template-columns: repeat(2, 1fr); gap: 0.625rem; margin: 1.25rem 0; }
-  .stat { padding: 0.875rem; }
-  .statValue { font-size: 1.2rem; }
+  .stat { padding: 0.875rem; min-width: 0; }
+  .statValue { font-size: 1.05rem; }
   .grid { grid-template-columns: 1fr; }
 }
 
@@ -71,6 +71,8 @@
 .statValue {
   font-size: 1.5rem;
   color: var(--primary);
+  overflow-wrap: anywhere;
+  line-height: 1.2;
 }
 
 .grid {

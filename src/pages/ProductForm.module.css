@@ -86,4 +86,7 @@
   font-size: 0.85rem;
   color: var(--text);
   margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: 100%;
 }
