@@ -46,6 +46,12 @@
   margin-top: 0.5rem;
 }
 
+@media (max-width: 560px) {
+  .form { padding: 1rem; }
+  .actions { flex-direction: column-reverse; }
+  .actions button { width: 100%; min-height: 44px; }
+}
+
 .submit {
   background: var(--primary);
   color: #0f172a;

@@ -31,3 +31,8 @@
 .action {
   flex-shrink: 0;
 }
+
+@media (max-width: 560px) {
+  .alert { flex-direction: column; align-items: stretch; text-align: center; }
+  .action button { width: 100%; }
+}

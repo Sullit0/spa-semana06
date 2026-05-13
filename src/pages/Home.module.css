@@ -34,6 +34,16 @@
 }
 .primaryBtn:hover { background: var(--primary-strong); border-color: var(--primary-strong); }
 
+@media (max-width: 560px) {
+  .hero { padding: 1.5rem 0.25rem 1.5rem; }
+  .cta { flex-direction: column; }
+  .cta button { width: 100%; min-height: 44px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 0.625rem; margin: 1.25rem 0; }
+  .stat { padding: 0.875rem; }
+  .statValue { font-size: 1.2rem; }
+  .grid { grid-template-columns: 1fr; }
+}
+
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
