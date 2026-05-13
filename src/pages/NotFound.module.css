@@ -1,0 +1,20 @@
+.wrap {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.code {
+  font-size: clamp(4rem, 12vw, 8rem);
+  font-weight: 800;
+  background: linear-gradient(90deg, #f87171, #fb923c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 0;
+  line-height: 1;
+}
+
+.msg {
+  color: var(--muted);
+  margin: 1rem 0 2rem;
+}
